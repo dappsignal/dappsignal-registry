@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "slug": "solportal-wallet",
+  "name": "SolPortal Wallet",
+  "tagline": "Self-custodial Solana wallet for web and Chrome",
+  "description": "SolPortal is a self-custodial Solana wallet for web and Chrome. Send, swap, and stake SOL, burn unwanted tokens and NFTs to reclaim rent SOL, and check any wallet's security with Wallet X-ray. Currently in beta. Web app: https://app.solportalwallet.com Chrome extension: https://chromewebstore.google.com/detail/ecolbgkaipjfnpoecelagapcodnmkcmi",
+  "logo_url": "https://app.solportalwallet.com/icons/icon-512.png",
+  "website_url": "https://solportalwallet.com",
+  "social_links": {
+    "x": "https://x.com/solportalwallet",
+    "telegram": "https://t.me/solportalwallet"
+  },
+  "primary_category_id": "wallets",
+  "tags": [
+    "wallet",
+    "solana",
+    "chrome-extension"
+  ],
+  "chains": [
+    {
+      "chain_id": "solana",
+      "addresses": []
+    }
+  ]
+}
