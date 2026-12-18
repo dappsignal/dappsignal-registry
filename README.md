@@ -7,7 +7,7 @@ The application source code lives in a separate repository. This repository cont
 <!-- BEGIN GENERATED PROJECT MATRIX -->
 ## Listed dApps by chain
 
-**101 dApps · 24 supported chains.** Projects are sorted alphabetically.
+**102 dApps · 24 supported chains.** Projects are sorted alphabetically.
 
 🟢 = at least one contract, program, or account address is registered for this dApp on that chain; click the dot to open its address records. 🔴 = no address is registered for that dApp/chain, including supported-chain listings with empty address mappings.
 
@@ -29,6 +29,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Balancer](https://dappsignal.com/projects/balancer) | 🔴 | [🟢](projects/balancer.json#L21 "1 registered address") | 🔴 | 🔴 | [🟢](projects/balancer.json#L30 "1 registered address") | [🟢](projects/balancer.json#L80 "1 registered address") |
 | [Beefy](https://dappsignal.com/projects/beefy) | [🟢](projects/beefy.json#L17 "1 registered address") | [🟢](projects/beefy.json#L26 "1 registered address") | [🟢](projects/beefy.json#L35 "1 registered address") | 🔴 | [🟢](projects/beefy.json#L74 "1 registered address") | 🔴 |
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Bitpont](https://dappsignal.com/projects/bitpont) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | [🟢](projects/blackrock-buidl.json#L21 "1 registered address") | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | [🟢](projects/bored-ape-yacht-club.json#L17 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | [🟢](projects/chainlink.json#L20 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -136,6 +137,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Balancer](https://dappsignal.com/projects/balancer) | [🟢](projects/balancer.json#L40 "1 registered address") | [🟢](projects/balancer.json#L50 "1 registered address") | [🟢](projects/balancer.json#L60 "1 registered address") | 🔴 | 🔴 | 🔴 |
 | [Beefy](https://dappsignal.com/projects/beefy) | [🟢](projects/beefy.json#L44 "1 registered address") | [🟢](projects/beefy.json#L64 "1 registered address") | [🟢](projects/beefy.json#L54 "1 registered address") | 🔴 | 🔴 | 🔴 |
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | [🟢](projects/benqi.json#L16 "1 registered address") | 🔴 | 🔴 | 🔴 |
+| [Bitpont](https://dappsignal.com/projects/bitpont) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -245,6 +247,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Balancer](https://dappsignal.com/projects/balancer) | [🟢](projects/balancer.json#L70 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Beefy](https://dappsignal.com/projects/beefy) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Bitpont](https://dappsignal.com/projects/bitpont) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -354,6 +357,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Balancer](https://dappsignal.com/projects/balancer) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Beefy](https://dappsignal.com/projects/beefy) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Bitpont](https://dappsignal.com/projects/bitpont) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
