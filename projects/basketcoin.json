@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "slug": "basketcoin",
+  "name": "BasketCoin",
+  "tagline": "BasketCoin (BKT) is an ERC-20 token on Base tracking an equal-weight basket of 16 currencies to preserve purchasing power.",
+  "description": "BasketCoin (BKT) is an ERC-20 token on Base designed to preserve purchasing power. It tracks an equal-weight basket of 16 currencies, 1/16 = 6.25% each, so a sharp move in any single currency changes the basket only slightly. BKT is backed by an onchain USDC reserve verifiable on Basescan. Users mint BKT with USDC and redeem BKT back to USDC through the onchain Vault; the 0.3% fee supports market liquidity. No yield; price can go down.",
+  "logo_url": "https://basket-coin.com/logo-256x256.png",
+  "website_url": "https://basket-coin.com",
+  "social_links": {
+    "x": "https://x.com/BasketCoinBKT",
+    "telegram": "https://t.me/BasketCoinHQ",
+    "github": "https://github.com/Anton-Manuilov/BasketCoin"
+  },
+  "primary_category_id": "defi",
+  "tags": [
+    "basket",
+    "purchasing-power",
+    "base"
+  ],
+  "chains": [
+    {
+      "chain_id": "base",
+      "addresses": [
+        {
+          "address": "0xa6FfD6B4b0c99F4c1750D4D411802A757Df14cA2",
+          "address_kind": "contract",
+          "start_position": 0
+        },
+        {
+          "address": "0xf1CA2eee2ab96290C799Df2006E41197B71244c9",
+          "address_kind": "contract",
+          "start_position": 0
+        }
+      ]
+    }
+  ]
+}
