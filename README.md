@@ -7,7 +7,7 @@ The application source code lives in a separate repository. This repository cont
 <!-- BEGIN GENERATED PROJECT MATRIX -->
 ## Listed dApps by chain
 
-**101 dApps · 24 supported chains.** Projects are sorted alphabetically.
+**102 dApps · 24 supported chains.** Projects are sorted alphabetically.
 
 🟢 = at least one contract, program, or account address is registered for this dApp on that chain; click the dot to open its address records. 🔴 = no address is registered for that dApp/chain, including supported-chain listings with empty address mappings.
 
@@ -31,6 +31,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | [🟢](projects/blackrock-buidl.json#L21 "1 registered address") | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | [🟢](projects/bored-ape-yacht-club.json#L17 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Celery](https://dappsignal.com/projects/celery) | 🔴 | 🔴 | [🟢](projects/celery.json#L23 "4 registered addresses") | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | [🟢](projects/chainlink.json#L20 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Circle (USDC)](https://dappsignal.com/projects/circle) | [🟢](projects/circle.json#L20 "1 registered address") | [🟢](projects/circle.json#L38 "1 registered address") | [🟢](projects/circle.json#L47 "1 registered address") | [🟢](projects/circle.json#L29 "1 registered address") | [🟢](projects/circle.json#L136 "1 registered address") | [🟢](projects/circle.json#L86 "1 registered address") |
 | [Clanker](https://dappsignal.com/projects/clanker) | 🔴 | [🟢](projects/clanker.json#L18 "2 registered addresses") | [🟢](projects/clanker.json#L32 "2 registered addresses") | 🔴 | 🔴 | 🔴 |
@@ -138,6 +139,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | [🟢](projects/benqi.json#L16 "1 registered address") | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Celery](https://dappsignal.com/projects/celery) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Circle (USDC)](https://dappsignal.com/projects/circle) | [🟢](projects/circle.json#L56 "1 registered address") | [🟢](projects/circle.json#L116 "1 registered address") | [🟢](projects/circle.json#L76 "1 registered address") | [🟢](projects/circle.json#L106 "1 registered address") | [🟢](projects/circle.json#L126 "1 registered address") | 🔴 |
 | [Clanker](https://dappsignal.com/projects/clanker) | 🔴 | 🔴 | 🔴 | [🟢](projects/clanker.json#L46 "2 registered addresses") | 🔴 | 🔴 |
@@ -247,6 +249,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Celery](https://dappsignal.com/projects/celery) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Circle (USDC)](https://dappsignal.com/projects/circle) | 🔴 | [🟢](projects/circle.json#L156 "1 registered address") | 🔴 | [🟢](projects/circle.json#L146 "1 registered address") | [🟢](projects/circle.json#L176 "1 registered address") | 🔴 |
 | [Clanker](https://dappsignal.com/projects/clanker) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -356,6 +359,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [BENQI](https://dappsignal.com/projects/benqi) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [BlackRock BUIDL](https://dappsignal.com/projects/blackrock-buidl) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Bored Ape Yacht Club](https://dappsignal.com/projects/bored-ape-yacht-club) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [Celery](https://dappsignal.com/projects/celery) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Chainlink](https://dappsignal.com/projects/chainlink) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Circle (USDC)](https://dappsignal.com/projects/circle) | [🟢](projects/circle.json#L96 "1 registered address") | 🔴 | 🔴 | 🔴 | [🟢](projects/circle.json#L66 "1 registered address") | [🟢](projects/circle.json#L166 "1 registered address") |
 | [Clanker](https://dappsignal.com/projects/clanker) | 🔴 | 🔴 | 🔴 | [🟢](projects/clanker.json#L61 "2 registered addresses") | [🟢](projects/clanker.json#L76 "2 registered addresses") | 🔴 |
