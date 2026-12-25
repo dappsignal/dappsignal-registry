@@ -7,7 +7,7 @@ The application source code lives in a separate repository. This repository cont
 <!-- BEGIN GENERATED PROJECT MATRIX -->
 ## Listed dApps by chain
 
-**101 dApps · 24 supported chains.** Projects are sorted alphabetically.
+**102 dApps · 24 supported chains.** Projects are sorted alphabetically.
 
 🟢 = at least one contract, program, or account address is registered for this dApp on that chain; click the dot to open its address records. 🔴 = no address is registered for that dApp/chain, including supported-chain listings with empty address mappings.
 
@@ -21,6 +21,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Aerodrome](https://dappsignal.com/projects/aerodrome) | 🔴 | [🟢](projects/aerodrome.json#L16 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Alchemy](https://dappsignal.com/projects/alchemy) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Ankr](https://dappsignal.com/projects/ankr) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [APEX Rising](https://dappsignal.com/projects/apex-rising) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [API3](https://dappsignal.com/projects/api3) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Aragon](https://dappsignal.com/projects/aragon) | [🟢](projects/aragon.json#L16 "1 registered address") | [🟢](projects/aragon.json#L26 "1 registered address") | [🟢](projects/aragon.json#L36 "1 registered address") | 🔴 | [🟢](projects/aragon.json#L46 "1 registered address") | 🔴 |
 | [Art Blocks](https://dappsignal.com/projects/art-blocks) | [🟢](projects/art-blocks.json#L19 "1 registered address") | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -128,6 +129,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Aerodrome](https://dappsignal.com/projects/aerodrome) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Alchemy](https://dappsignal.com/projects/alchemy) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Ankr](https://dappsignal.com/projects/ankr) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [APEX Rising](https://dappsignal.com/projects/apex-rising) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [API3](https://dappsignal.com/projects/api3) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Aragon](https://dappsignal.com/projects/aragon) | [🟢](projects/aragon.json#L56 "1 registered address") | [🟢](projects/aragon.json#L66 "1 registered address") | [🟢](projects/aragon.json#L76 "1 registered address") | 🔴 | 🔴 | 🔴 |
 | [Art Blocks](https://dappsignal.com/projects/art-blocks) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -237,6 +239,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Aerodrome](https://dappsignal.com/projects/aerodrome) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Alchemy](https://dappsignal.com/projects/alchemy) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Ankr](https://dappsignal.com/projects/ankr) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [APEX Rising](https://dappsignal.com/projects/apex-rising) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [API3](https://dappsignal.com/projects/api3) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Aragon](https://dappsignal.com/projects/aragon) | 🔴 | 🔴 | [🟢](projects/aragon.json#L86 "1 registered address") | 🔴 | [🟢](projects/aragon.json#L96 "1 registered address") | 🔴 |
 | [Art Blocks](https://dappsignal.com/projects/art-blocks) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
@@ -346,6 +349,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Aerodrome](https://dappsignal.com/projects/aerodrome) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Alchemy](https://dappsignal.com/projects/alchemy) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Ankr](https://dappsignal.com/projects/ankr) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [APEX Rising](https://dappsignal.com/projects/apex-rising) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [API3](https://dappsignal.com/projects/api3) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Aragon](https://dappsignal.com/projects/aragon) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Art Blocks](https://dappsignal.com/projects/art-blocks) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
