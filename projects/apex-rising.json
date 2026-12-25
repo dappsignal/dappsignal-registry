@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "slug": "apex-rising",
+  "name": "APEX Rising",
+  "tagline": "Multi-chain DeFi hub for cross-chain token swaps, perpetuals, prediction markets, lending, and token launches.",
+  "description": "APEX Rising is a multi-chain DeFi hub offering cross-chain token swaps, perpetuals, prediction markets, lending, auto-compounding vaults, and a token launchpad. The swap app is at https://swap.apexrising.io.",
+  "logo_url": "https://apexrising.io/icons/apex-swap-512.png",
+  "website_url": "https://apexrising.io",
+  "social_links": {
+    "x": "https://x.com/ApexRisingio",
+    "telegram": "https://t.me/apexrisingio"
+  },
+  "primary_category_id": "defi",
+  "subcategory_id": "dex-trading",
+  "tags": [
+    "dex-trading",
+    "cross-chain",
+    "multi-chain"
+  ],
+  "chains": [
+    {
+      "chain_id": "base",
+      "addresses": []
+    },
+    {
+      "chain_id": "ethereum",
+      "addresses": []
+    },
+    {
+      "chain_id": "arbitrum",
+      "addresses": []
+    },
+    {
+      "chain_id": "bnb-smart-chain",
+      "addresses": []
+    },
+    {
+      "chain_id": "polygon",
+      "addresses": []
+    },
+    {
+      "chain_id": "optimism",
+      "addresses": []
+    },
+    {
+      "chain_id": "avalanche",
+      "addresses": []
+    },
+    {
+      "chain_id": "sonic",
+      "addresses": []
+    },
+    {
+      "chain_id": "linea",
+      "addresses": []
+    },
+    {
+      "chain_id": "unichain",
+      "addresses": []
+    },
+    {
+      "chain_id": "hyperevm",
+      "addresses": []
+    },
+    {
+      "chain_id": "scroll",
+      "addresses": []
+    },
+    {
+      "chain_id": "mantle",
+      "addresses": []
+    },
+    {
+      "chain_id": "ink",
+      "addresses": []
+    },
+    {
+      "chain_id": "gnosis",
+      "addresses": []
+    },
+    {
+      "chain_id": "robinhood-chain",
+      "addresses": []
+    },
+    {
+      "chain_id": "solana",
+      "addresses": []
+    }
+  ]
+}
