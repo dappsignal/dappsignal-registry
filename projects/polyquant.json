@@ -2,10 +2,10 @@
   "schema_version": 1,
   "slug": "polyquant",
   "name": "PolyQuant",
-  "tagline": "Non-custodial Polymarket copy trading with a live public paper-trading simulator on Polygon.",
-  "description": "PolyQuant is a non-custodial Polymarket copy trading platform on Polygon. Try the public paper-trading simulation live at polyquant.vip/start with no signup required, or join the invite-only beta waitlist (closing Dec 23, 2026) for real-money copy trading with risk guardrails and geoblock enforcement. Not financial advice. Not affiliated with Polymarket.",
+  "tagline": "Non-custodial copy trading for Polymarket, paper first",
+  "description": "PolyQuant is a non-custodial Polymarket copy trading platform on Polygon. It is live and open to everyone, with no waitlist. Pick a trader or paste any address, test your setup in paper mode, then go live with your own sizing, risk limits and slippage caps. Your funds stay in your own wallet.",
   "logo_url": "https://polyquant.vip/brand/mark.svg",
-  "website_url": "https://polyquant.vip/start",
+  "website_url": "https://polyquant.vip",
   "social_links": {
     "x": "https://x.com/HiddenTerps"
   },
