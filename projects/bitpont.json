@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "slug": "bitpont",
+  "name": "Bitpont",
+  "tagline": "Token swaps and cross-chain asset lookup for wallet users",
+  "description": "Bitpont lets wallet users check token addresses and review available swap quotes before signing. Its bridge directory identifies source and destination assets by network and contract address. On Gnosis, Ink, Mantle, Ronin, Scroll, World Chain and ZKsync Era, this entry covers bridge discovery only. The other listed networks also have same-chain swap pages. Live routes depend on the pair, amount and provider.",
+  "logo_url": "https://www.bitpont.com/assets/bitpont-logo.png",
+  "website_url": "https://www.bitpont.com/",
+  "social_links": {
+    "x": "https://x.com/bitpont",
+    "github": "https://github.com/bitpont",
+    "docs": "https://www.bitpont.com/developers/quickstart/"
+  },
+  "primary_category_id": "defi",
+  "subcategory_id": "dex-trading",
+  "tags": [
+    "dex",
+    "aggregator",
+    "bridge"
+  ],
+  "chains": [
+    {
+      "chain_id": "ethereum",
+      "addresses": []
+    },
+    {
+      "chain_id": "base",
+      "addresses": []
+    },
+    {
+      "chain_id": "bnb-smart-chain",
+      "addresses": []
+    },
+    {
+      "chain_id": "solana",
+      "addresses": []
+    },
+    {
+      "chain_id": "polygon",
+      "addresses": []
+    },
+    {
+      "chain_id": "hyperevm",
+      "addresses": []
+    },
+    {
+      "chain_id": "arbitrum",
+      "addresses": []
+    },
+    {
+      "chain_id": "optimism",
+      "addresses": []
+    },
+    {
+      "chain_id": "avalanche",
+      "addresses": []
+    },
+    {
+      "chain_id": "monad",
+      "addresses": []
+    },
+    {
+      "chain_id": "plasma",
+      "addresses": []
+    },
+    {
+      "chain_id": "mantle",
+      "addresses": []
+    },
+    {
+      "chain_id": "gnosis",
+      "addresses": []
+    },
+    {
+      "chain_id": "unichain",
+      "addresses": []
+    },
+    {
+      "chain_id": "linea",
+      "addresses": []
+    },
+    {
+      "chain_id": "sonic",
+      "addresses": []
+    },
+    {
+      "chain_id": "zksync-era",
+      "addresses": []
+    },
+    {
+      "chain_id": "scroll",
+      "addresses": []
+    },
+    {
+      "chain_id": "ink",
+      "addresses": []
+    },
+    {
+      "chain_id": "berachain",
+      "addresses": []
+    },
+    {
+      "chain_id": "ronin",
+      "addresses": []
+    },
+    {
+      "chain_id": "robinhood-chain",
+      "addresses": []
+    },
+    {
+      "chain_id": "arc",
+      "addresses": []
+    },
+    {
+      "chain_id": "world-chain",
+      "addresses": []
+    }
+  ]
+}
