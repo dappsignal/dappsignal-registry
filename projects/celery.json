@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "slug": "celery",
+  "name": "Celery",
+  "tagline": "18+ pixel card game on BNB Smart Chain with paid random NFT draws, set fusion and trading.",
+  "description": "Collect eight different card positions of one quality, trade for missing pieces or consume a complete set in fusion. Players can inspect sample costs without a wallet. The separate free practice puzzles award no assets. Live draws are random and nonrefundable. Keeper prepayment and network gas in BNB still apply when a card price is waived. The optional CEL wheel carries a risk of losing the full stake. Activity here covers the draw, card NFT, fusion and card market contracts. A single action can involve multiple contracts.",
+  "logo_url": "https://celery.trade/brand/favicon.svg",
+  "website_url": "https://app.celery.trade/",
+  "social_links": {
+    "x": "https://x.com/celery_org",
+    "github": "https://github.com/celery-pub/celery-agent",
+    "docs": "https://celery.trade/brand/whitepaper.html"
+  },
+  "primary_category_id": "games",
+  "subcategory_id": "games-games",
+  "tags": [
+    "collectible-cards",
+    "nft",
+    "set-collection"
+  ],
+  "chains": [
+    {
+      "chain_id": "bnb-smart-chain",
+      "addresses": [
+        {
+          "address": "0xe5f4D3347AcC359f82D2203286417b61c3e039d8",
+          "address_kind": "contract",
+          "start_position": 139464990
+        },
+        {
+          "address": "0x2c21701e334d76c6e7e0ed823cd2068f46cb049e",
+          "address_kind": "contract",
+          "start_position": 139464951
+        },
+        {
+          "address": "0x982c97dE37bb326949Bc83cd361228B7574b1Bb1",
+          "address_kind": "contract",
+          "start_position": 139465022
+        },
+        {
+          "address": "0x7F38b949345CbCaB7Db3bA76aCa13364Fa63449C",
+          "address_kind": "contract",
+          "start_position": 139465028
+        }
+      ]
+    }
+  ]
+}
