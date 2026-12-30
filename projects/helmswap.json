@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "slug": "helmswap",
+  "name": "HelmSwap",
+  "tagline": "Non-custodial swap terminal on Solana, Base, Ethereum, BNB Chain, Ink, HyperEVM, Elysium and Arc. HelmSwap supports ETH and USDG swaps on Robinhood Chain.",
+  "description": "HelmSwap is a non-custodial swap terminal for Solana, Base, Ethereum, BNB Chain, Ink, HyperEVM, Elysium and Arc. Connect your own wallet, pick a token pair, and sign each swap yourself. HelmSwap never holds funds or keys. Every quote shows the fee before you sign. HelmSwap supports ETH and USDG swaps on Robinhood Chain. No token, no account.",
+  "logo_url": "https://helmswap.com/icon-512.png",
+  "website_url": "https://helmswap.com",
+  "social_links": {
+    "x": "https://x.com/HelmSwap"
+  },
+  "primary_category_id": "defi",
+  "subcategory_id": "dex-trading",
+  "tags": [
+    "dex",
+    "swap",
+    "multichain"
+  ],
+  "chains": [
+    {
+      "chain_id": "base",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "bnb-smart-chain",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "ethereum",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "hyperevm",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "ink",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "robinhood-chain",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "arc",
+      "addresses": [
+        {
+          "address_kind": "contract",
+          "address": "0x2384EFffE80523aAe945d996257810282D4E25eB"
+        }
+      ]
+    },
+    {
+      "chain_id": "solana",
+      "addresses": []
+    }
+  ]
+}
