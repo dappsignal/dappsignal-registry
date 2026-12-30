@@ -7,7 +7,7 @@ The application source code lives in a separate repository. This repository cont
 <!-- BEGIN GENERATED PROJECT MATRIX -->
 ## Listed dApps by chain
 
-**101 dApps · 24 supported chains.** Projects are sorted alphabetically.
+**102 dApps · 24 supported chains.** Projects are sorted alphabetically.
 
 🟢 = at least one contract, program, or account address is registered for this dApp on that chain; click the dot to open its address records. 🔴 = no address is registered for that dApp/chain, including supported-chain listings with empty address mappings.
 
@@ -82,6 +82,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Phantom](https://dappsignal.com/projects/phantom) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pocket Network](https://dappsignal.com/projects/pocket-network) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Polymarket](https://dappsignal.com/projects/polymarket) | 🔴 | 🔴 | 🔴 | 🔴 | [🟢](projects/polymarket.json#L16 "3 registered addresses") | 🔴 |
+| [PolyQuant](https://dappsignal.com/projects/polyquant) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Predict.fun](https://dappsignal.com/projects/predict-fun) | 🔴 | 🔴 | [🟢](projects/predict-fun.json#L18 "2 registered addresses") | 🔴 | 🔴 | 🔴 |
 | [pump.fun](https://dappsignal.com/projects/pump-fun) | 🔴 | 🔴 | 🔴 | [🟢](projects/pump-fun.json#L19 "1 registered address") | 🔴 | 🔴 |
 | [Pyth Network](https://dappsignal.com/projects/pyth-network) | [🟢](projects/pyth-network.json#L19 "1 registered address") | [🟢](projects/pyth-network.json#L28 "1 registered address") | [🟢](projects/pyth-network.json#L37 "1 registered address") | [🟢](projects/pyth-network.json#L46 "1 registered address") | [🟢](projects/pyth-network.json#L115 "1 registered address") | [🟢](projects/pyth-network.json#L85 "1 registered address") |
@@ -189,6 +190,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Phantom](https://dappsignal.com/projects/phantom) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pocket Network](https://dappsignal.com/projects/pocket-network) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Polymarket](https://dappsignal.com/projects/polymarket) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [PolyQuant](https://dappsignal.com/projects/polyquant) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Predict.fun](https://dappsignal.com/projects/predict-fun) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [pump.fun](https://dappsignal.com/projects/pump-fun) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pyth Network](https://dappsignal.com/projects/pyth-network) | [🟢](projects/pyth-network.json#L55 "1 registered address") | [🟢](projects/pyth-network.json#L105 "1 registered address") | 🔴 | [🟢](projects/pyth-network.json#L95 "1 registered address") | 🔴 | 🔴 |
@@ -298,6 +300,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Phantom](https://dappsignal.com/projects/phantom) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pocket Network](https://dappsignal.com/projects/pocket-network) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Polymarket](https://dappsignal.com/projects/polymarket) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [PolyQuant](https://dappsignal.com/projects/polyquant) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Predict.fun](https://dappsignal.com/projects/predict-fun) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [pump.fun](https://dappsignal.com/projects/pump-fun) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pyth Network](https://dappsignal.com/projects/pyth-network) | 🔴 | 🔴 | 🔴 | [🟢](projects/pyth-network.json#L135 "1 registered address") | 🔴 | 🔴 |
@@ -407,6 +410,7 @@ This matrix describes registry address mappings. A green dot does not indicate c
 | [Phantom](https://dappsignal.com/projects/phantom) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pocket Network](https://dappsignal.com/projects/pocket-network) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Polymarket](https://dappsignal.com/projects/polymarket) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
+| [PolyQuant](https://dappsignal.com/projects/polyquant) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Predict.fun](https://dappsignal.com/projects/predict-fun) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [pump.fun](https://dappsignal.com/projects/pump-fun) | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 | 🔴 |
 | [Pyth Network](https://dappsignal.com/projects/pyth-network) | 🔴 | [🟢](projects/pyth-network.json#L75 "1 registered address") | 🔴 | [🟢](projects/pyth-network.json#L125 "1 registered address") | [🟢](projects/pyth-network.json#L65 "1 registered address") | 🔴 |

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "slug": "polyquant",
+  "name": "PolyQuant",
+  "tagline": "Non-custodial copy trading for Polymarket, paper first",
+  "description": "PolyQuant is a non-custodial Polymarket copy trading platform on Polygon. It is live and open to everyone, with no waitlist. Pick a trader or paste any address, test your setup in paper mode, then go live with your own sizing, risk limits and slippage caps. Your funds stay in your own wallet.",
+  "logo_url": "https://polyquant.vip/brand/mark.svg",
+  "website_url": "https://polyquant.vip",
+  "social_links": {
+    "x": "https://x.com/HiddenTerps"
+  },
+  "primary_category_id": "prediction-markets",
+  "tags": [
+    "prediction-markets",
+    "polygon",
+    "copy-trading"
+  ],
+  "chains": [
+    {
+      "chain_id": "polygon",
+      "addresses": []
+    }
+  ]
+}
